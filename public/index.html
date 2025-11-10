@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Моя семья — мой космос</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages/home.css" />
+</head>
+<body class="theme-dark">
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="media/img/logo.svg" alt="Моя семья — мой космос" />
+      </a>
+      <nav class="nav">
+        <a href="#auth">Вход</a>
+        <a href="registration.html">Регистрация</a>
+        <a href="account.html">Личный кабинет</a>
+        <a href="#about">О нас</a>
+        <a href="#competitions">Конкурсы</a>
+        <a href="#search">Поиск</a>
+        <a href="#contacts">Контакты</a>
+        <a href="index-light.html">Светлая тема</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Слайдер популярных конкурсов -->
+    <section class="slider" id="popular">
+      <div class="slide active">
+        <img src="media/img/placeholder.png" alt="Семейная ракета" />
+        <h3>Семейная ракета</h3>
+        <p>Постройте ракету из подручных материалов</p>
+        <div class="rating">★★★★☆</div>
+        <a href="competition.html" class="btn">Подробнее</a>
+      </div>
+    </section>
+
+    <!-- Форма входа -->
+    <section id="auth" class="auth-form">
+      <h2>Вход</h2>
+      <form>
+        <input type="email" placeholder="Email" required />
+        <input type="password" placeholder="Пароль" required />
+        <button type="submit" class="btn">Войти</button>
+        <a href="#" class="link">Забыли пароль?</a>
+      </form>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="about">
+      <h2>О нас</h2>
+      <p>Сообщество любителей космоса г. Калуги было основано в 2010 году. За время своей деятельности мы провели более 50 мероприятий, посвящённых освоению космоса, включая лекции, мастер-классы и семейные фестивали.<br>
+      В 2024 году, в рамках празднования Года семьи, мы решили объединить две важные темы — семью и космос — и создать масштабное городское событие «Моя семья — мой космос».<br>
+      Мы верим, что космос объединяет поколения, вдохновляет на открытия и укрепляет связи между родными людьми.</p>
+      <img src="media/img/placeholder.png" alt="Наши мероприятия" />
+    </section>
+
+    <!-- Приветствие -->
+    <section class="greeting">
+      <h2>Приветствие от организаторов</h2>
+      <video controls src="media/video/hello.mp4"></video>
+    </section>
+
+    <!-- Конкурсы -->
+    <section id="competitions" class="competitions-grid">
+      <h2>Конкурсы</h2>
+      <div class="card">
+        <img src="media/img/placeholder.png" alt="Семейная ракета" />
+        <h3>Семейная ракета</h3>
+        <p>Постройте ракету из подручных материалов</p>
+        <div class="rating">★★★★☆</div>
+        <span>Записано: 12</span>
+        <a href="registration.html" class="btn">Записаться</a>
+      </div>
+      <div class="card">
+        <img src="media/img/placeholder.png" alt="Космический рисунок" />
+        <h3>Космический рисунок</h3>
+        <p>Нарисуйте ваше видение космоса</p>
+        <div class="rating">★★★☆☆</div>
+        <span>Записано: 8</span>
+        <a href="registration.html" class="btn">Записаться</a>
+      </div>
+      <div class="card">
+        <img src="media/img/placeholder.png" alt="Лунная семейная эстафета" />
+        <h3>Лунная семейная эстафета</h3>
+        <p>Семейная спортивная игра на ловкость</p>
+        <div class="rating">★★★★★</div>
+        <span>Записано: 15</span>
+        <a href="registration.html" class="btn">Записаться</a>
+      </div>
+      <div class="card">
+        <img src="media/img/placeholder.png" alt="Звёздное сообщение" />
+        <h3>Звёздное сообщение</h3>
+        <p>Создайте послание для инопланетян</p>
+        <div class="rating">★★★☆☆</div>
+        <span>Записано: 5</span>
+        <a href="registration.html" class="btn">Записаться</a>
+      </div>
+      <div class="card">
+        <img src="media/img/placeholder.png" alt="Гагаринский семейный квест" />
+        <h3>Гагаринский семейный квест</h3>
+        <p>Увлекательный квест по истории космонавтики</p>
+        <div class="rating">★★★★☆</div>
+        <span>Записано: 10</span>
+        <a href="registration.html" class="btn">Записаться</a>
+      </div>
+    </section>
+
+    <!-- Поиск -->
+    <section id="search" class="search-box">
+      <input type="text" list="competitions-list" placeholder="Поиск конкурсов..." />
+      <button class="btn">Поиск</button>
+      <datalist id="competitions-list">
+        <option value="Семейная ракета">
+        <option value="Космический рисунок">
+        <option value="Лунная семейная эстафета">
+        <option value="Звёздное сообщение">
+        <option value="Гагаринский семейный квест">
+      </datalist>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="reviews">
+      <h2>Отзывы</h2>
+      <div class="review-slide">
+        <img src="media/img/placeholder.png" alt="Иван Петров" class="review-avatar" />
+        <h4>Иван Петров</h4>
+        <p>Участвовали всей семьёй в прошлом году. Ребёнок до сих пор вспоминает!</p>
+        <time>12.06.2023</time>
+      </div>
+      <div class="review-slide">
+        <img src="media/img/placeholder.png" alt="Анна Сидорова" class="review-avatar" />
+        <h4>Анна Сидорова</h4>
+        <p>Организация на высшем уровне. Обязательно придём снова!</p>
+        <time>18.07.2023</time>
+      </div>
+      <div class="review-slide">
+        <img src="media/img/placeholder.png" alt="Михаил Козлов" class="review-avatar" />
+        <h4>Михаил Козлов</h4>
+        <p>Отличная возможность провести время с детьми и узнать что-то новое о космосе!</p>
+        <time>05.08.2023</time>
+      </div>
+    </section>
+
+    <!-- Подписка -->
+    <section class="subscribe-form">
+      <h3>Подпишитесь на новости</h3>
+      <form>
+        <input type="email" placeholder="Ваш email" required />
+        <label><input type="checkbox" required /> Согласен на обработку ПД</label>
+        <button type="submit" class="btn">Подписаться</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contacts" class="footer">
+    <div class="container">
+      <a href="tel:+74842234567">+7 (4842) 23-45-67</a>
+      <a href="mailto:family@cosmos.ru">family@cosmos.ru</a>
+      <nav class="footer-nav">
+        <a href="index.html">Главная</a>
+        <a href="index-light.html">Светлая</a>
+        <a href="registration.html">Регистрация</a>
+        <a href="competition.html">Конкурс</a>
+        <a href="account.html">Личный кабинет</a>
+        <a href="404.html">404</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

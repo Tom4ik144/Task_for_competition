@@ -1,0 +1,27 @@
+/* print.css */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .no-screen {
+    display: block !important;
+  }
+
+  body, h1, h2, h3, p, div, span, a {
+    color: black !important;
+    background: white !important;
+  }
+
+  img {
+    filter: grayscale(100%) !important;
+    opacity: 1 !important;
+  }
+
+  /* Убираем фон, тени */
+  * {
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+}

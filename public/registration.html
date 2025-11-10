@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Регистрация</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages/registration.css" />
+</head>
+<body class="theme-dark">
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="media/img/logo.svg" alt="Моя семья — мой космос" />
+      </a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="account.html">Личный кабинет</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="form-page">
+    <h1>Регистрация</h1>
+    <form id="registrationForm">
+      <input type="email" placeholder="Email" required />
+      <input type="text" placeholder="Имя" required />
+      <input type="text" placeholder="Фамилия" required />
+      <label>Возраст:
+        <input type="number" min="1" max="120" />
+        или
+        <select>
+          <option value="">–</option>
+          <option value="5-10">5–10</option>
+          <option value="11-17">11–17</option>
+          <option value="18+">18+</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>Пол</legend>
+        <label><input type="radio" name="gender" value="m" required /> Мужской</label>
+        <label><input type="radio" name="gender" value="f" required /> Женский</label>
+      </fieldset>
+      <input type="password" placeholder="Пароль" minlength="3" required />
+      <input type="password" placeholder="Повтор пароля" required />
+      <div class="upload-area">
+        <label>Семейная фотография</label>
+        <input type="file" accept="image/*" />
+      </div>
+
+      <!-- Члены семьи -->
+      <div class="family-member">
+        <h3>Член семьи 1</h3>
+        <input type="text" placeholder="Фамилия" />
+        <input type="text" placeholder="Имя" />
+        <input type="number" placeholder="Возраст" min="1" />
+        <select><option>Мужской</option><option>Женский</option></select>
+      </div>
+      <div class="family-member">
+        <h3>Член семьи 2</h3>
+        <input type="text" placeholder="Фамилия" />
+        <input type="text" placeholder="Имя" />
+        <input type="number" placeholder="Возраст" min="1" />
+        <select><option>Мужской</option><option>Женский</option></select>
+      </div>
+
+      <label>
+        <input type="checkbox" required />
+        Согласен на обработку персональных данных
+      </label>
+      <button type="submit" class="btn">Зарегистрироваться</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="tel:+74842234567">+7 (4842) 23-45-67</a>
+      <a href="mailto:family@cosmos.ru">family@cosmos.ru</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

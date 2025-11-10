@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Личный кабинет</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages/account.css" />
+</head>
+<body class="theme-dark">
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="media/img/logo.svg" alt="Моя семья — мой космос" />
+      </a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="#">Выход</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="form-page">
+    <h1>Записаться на конкурс</h1>
+    <form id="accountForm">
+      <label>
+        Конкурс:
+        <select required>
+          <option value="">Выберите...</option>
+          <option>Семейная ракета</option>
+          <option>Космический рисунок</option>
+          <option>Лунная семейная эстафета</option>
+          <option>Звёздное сообщение</option>
+          <option>Гагаринский семейный квест</option>
+        </select>
+      </label>
+      <label>
+        Дата:
+        <input type="date" value="2024-07-08" readonly />
+      </label>
+      <label>
+        Время:
+        <input type="time" min="09:00" max="21:00" required />
+      </label>
+      <label>
+        Количество человек:
+        <input type="number" min="1" required />
+      </label>
+      <button type="submit" class="btn">Записаться</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="tel:+74842234567">+7 (4842) 23-45-67</a>
+      <a href="mailto:family@cosmos.ru">family@cosmos.ru</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

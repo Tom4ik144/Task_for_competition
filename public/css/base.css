@@ -1,0 +1,74 @@
+:root {
+  --color-primary: #2a0a47;       /* из UIkit.jpg */
+  --color-accent: #FFD700;        /* золотой */
+  --color-bg-dark: #0f0c14;
+  --color-bg-light: #ffffff;
+  --color-text-dark: #f0f0f0;
+  --color-text-light: #111111;
+  --font-orbitron: 'Orbitron', sans-serif;
+  --font-roboto: 'Roboto', sans-serif;
+}
+
+/* Сброс */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-roboto);
+  line-height: 1.6;
+  background: var(--color-bg-dark);
+  color: var(--color-text-dark);
+  transition: background 0.3s, color 0.3s;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Шрифты */
+@font-face {
+  font-family: 'Orbitron';
+  src: url('../media/fonts/Orbitron-Bold.woff2') format('woff2');
+  font-weight: bold;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../media/fonts/Roboto-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-display: swap;
+}
+
+/* Общие утилиты */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

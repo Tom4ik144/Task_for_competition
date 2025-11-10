@@ -1,0 +1,27 @@
+/* pages/home-light.css */
+body.theme-light {
+  background: var(--color-bg-light);
+  color: var(--color-text-light);
+}
+
+body.theme-light .header,
+body.theme-light .footer {
+  background: #f8f8f8;
+  color: #222;
+}
+
+body.theme-light .card,
+body.theme-light .review-slide,
+body.theme-light .family-member {
+  background: #f0f0f0;
+  color: #222;
+}
+
+body.theme-light .btn {
+  background: var(--color-primary);
+  color: white;
+}
+
+body.theme-light a {
+  color: var(--color-primary);
+}

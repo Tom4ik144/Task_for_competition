@@ -1,0 +1,21 @@
+/* pages/competition.css */
+.comp-image {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  margin: 1rem 0;
+  font-weight: bold;
+}
+
+.print-review {
+  margin-top: 2rem;
+  padding: 15px;
+  border-left: 3px solid var(--color-accent);
+  font-style: italic;
+}

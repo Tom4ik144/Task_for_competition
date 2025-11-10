@@ -1,0 +1,61 @@
+/* layout.css */
+.header {
+  background: rgba(10, 5, 20, 0.95);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(5px);
+}
+
+.logo {
+  font-family: var(--font-orbitron);
+  font-size: 1.4rem;
+  color: var(--color-accent);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.footer {
+  background: rgba(5, 2, 10, 0.95);
+  padding: 2rem 0;
+  margin-top: 3rem;
+  color: var(--color-text-dark);
+}
+
+.footer a {
+  color: var(--color-accent);
+}
+
+.footer-nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .footer-nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

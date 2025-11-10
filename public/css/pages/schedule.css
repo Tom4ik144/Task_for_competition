@@ -1,0 +1,51 @@
+/* pages/schedule.css */
+.schedule-table {
+  display: grid;
+  grid-template-columns: 200px repeat(12, 1fr);
+  gap: 2px;
+  margin: 2rem 0;
+  font-size: 0.85rem;
+}
+
+.time-slots > div,
+.competitions-rows .row > div {
+  aspect-ratio: 1/1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #444;
+  font-size: 0.8rem;
+  background: rgba(30, 20, 50, 0.3);
+}
+
+.comp-name {
+  font-weight: bold;
+  text-align: left;
+  padding-left: 8px;
+}
+
+.slot.full {
+  background: #220011;
+  color: #666;
+  text-decoration: line-through;
+}
+
+@media (max-width: 1100px) {
+  .schedule-table {
+    grid-template-columns: 150px repeat(8, 1fr);
+  }
+  .time-slots > div:nth-child(n+10),
+  .competitions-rows .row > div:nth-child(n+10) {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .schedule-table {
+    grid-template-columns: 120px repeat(6, 1fr);
+  }
+  .time-slots > div:nth-child(n+8),
+  .competitions-rows .row > div:nth-child(n+8) {
+    display: none;
+  }
+}
